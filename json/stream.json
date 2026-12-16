@@ -280,7 +280,9 @@
         "uploaded": true
     },
     {
-        "url": "https://www.youtube.com/watch?v=YIxi2-ingos"
+        "url": "https://www.youtube.com/watch?v=YIxi2-ingos",
+        "streamed": true,
+        "uploaded": true
     },
     {
         "url": "https://www.youtube.com/watch?v=7pWRiSCU9lk"
