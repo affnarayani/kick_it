@@ -395,7 +395,9 @@
         "uploaded": true
     },
     {
-        "url": "https://www.youtube.com/watch?v=YyVv2MdESS0"
+        "url": "https://www.youtube.com/watch?v=YyVv2MdESS0",
+        "streamed": true,
+        "uploaded": true
     },
     {
         "url": "https://www.youtube.com/watch?v=Ek8M8bWmlog"
