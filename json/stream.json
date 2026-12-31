@@ -470,7 +470,9 @@
         "uploaded": true
     },
     {
-        "url": "https://www.youtube.com/watch?v=DyFSrVlAGqg"
+        "url": "https://www.youtube.com/watch?v=DyFSrVlAGqg",
+        "streamed": true,
+        "uploaded": true
     },
     {
         "url": "https://www.youtube.com/watch?v=aIPzc02N_eM"
